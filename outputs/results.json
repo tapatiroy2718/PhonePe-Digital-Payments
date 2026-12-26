@@ -1,0 +1,112 @@
+{
+  "cagr_value": 91.8,
+  "cagr_count": 97.2,
+  "h1_2026_vs_h1_2025": 17.4,
+  "value": {
+    "2018": 1.6,
+    "2019": 6.3,
+    "2020": 14.7,
+    "2021": 33.1,
+    "2022": 63.0,
+    "2023": 94.6,
+    "2024": 129.7,
+    "2025": 155.4,
+    "2026": 88.9
+  },
+  "atv": {
+    "2018": 1467.0,
+    "2019": 1525.0,
+    "2020": 1827.0,
+    "2021": 1793.0,
+    "2022": 1630.0,
+    "2023": 1471.0,
+    "2024": 1306.0,
+    "2025": 1209.0,
+    "2026": 1187.0
+  },
+  "mix": {
+    "2018": {
+      "P2P": 47.3,
+      "Retail": 49.3,
+      "Utility": 3.5
+    },
+    "2019": {
+      "P2P": 47.4,
+      "Retail": 47.5,
+      "Utility": 5.1
+    },
+    "2020": {
+      "P2P": 43.5,
+      "Retail": 45.4,
+      "Utility": 11.1
+    },
+    "2021": {
+      "P2P": 42.1,
+      "Retail": 43.1,
+      "Utility": 14.9
+    },
+    "2022": {
+      "P2P": 38.0,
+      "Retail": 52.1,
+      "Utility": 9.9
+    },
+    "2023": {
+      "P2P": 35.4,
+      "Retail": 56.4,
+      "Utility": 8.2
+    },
+    "2024": {
+      "P2P": 33.4,
+      "Retail": 59.8,
+      "Utility": 6.8
+    },
+    "2025": {
+      "P2P": 32.0,
+      "Retail": 61.9,
+      "Utility": 6.0
+    },
+    "2026": {
+      "P2P": 31.2,
+      "Retail": 63.2,
+      "Utility": 5.5
+    }
+  },
+  "top10_district_share": 18.1,
+  "districts": 783,
+  "bengaluru": 7.92,
+  "top5_state_share": 52.7,
+  "users_latest_m": 711.7,
+  "merchants_latest_m": 50.7,
+  "users_per_merchant_india": 13.9,
+  "gap_top": {
+    "Tamil Nadu": 472000.0,
+    "Andhra Pradesh": 449000.0,
+    "Karnataka": 436000.0,
+    "Gujarat": 389000.0,
+    "Chhattisgarh": 210000.0
+  },
+  "upm_top": {
+    "Arunachal Pradesh": 28.0,
+    "Nagaland": 33.0,
+    "Goa": 36.0,
+    "Andaman and Nicobar Islands": 40.0,
+    "Sikkim": 44.0,
+    "Meghalaya": 45.0,
+    "Lakshadweep": 47.0,
+    "Ladakh": 88.0
+  },
+  "q2_2020_change": -1.9,
+  "q3_2020_change": 47.5,
+  "season_detrended": {
+    "1": 0.6,
+    "2": 1.0,
+    "3": -1.4,
+    "4": -0.0
+  },
+  "season_raw": {
+    "1": 21.6,
+    "2": 24.0,
+    "3": 25.8,
+    "4": 28.6
+  }
+}

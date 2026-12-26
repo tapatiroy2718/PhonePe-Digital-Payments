@@ -1,0 +1,5 @@
+Hypothesis (H0),Test,Result,p,Verdict
+North-East grows as fast as the rest,Mann-Whitney,median 29% vs 19%,1.2e-05,Rejected
+Each quarter has the same share of the year (raw),ANOVA,"Q1 21.6%, Q4 28.6%",9.3e-06,"Rejected, but growth causes this"
+No season effect once growth is removed,ANOVA on detrended values,range -1.4% to +1.0%,0.626,Not rejected
+Transaction size is unrelated to users per merchant,Spearman,rho = 0.26,0.125,Not rejected
